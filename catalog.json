@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-14T14:30:17Z",
+  "generated": "2026-12-14T15:39:58Z",
   "apps": [
     {
       "id": "autobrawl",
@@ -1345,9 +1345,9 @@
     }
   ],
   "portmart": {
-    "version": "0.1.8",
-    "url": "https://github.com/mercurious/portmart-catalog/releases/download/portmart-v0.1.8/portmart-aarch64.tar.gz",
-    "sha256": "48ad777db9bbf7457426aca0487a58479a2a307328a4989bd2a123987b5852fd",
-    "size": 22960306
+    "version": "0.1.9",
+    "url": "https://github.com/mercurious/portmart-catalog/releases/download/portmart-v0.1.9/portmart-aarch64.tar.gz",
+    "sha256": "b34a2a3ba043392cf50124e6a7b46c410a0cf2aaaacfea2cb85354772ec91227",
+    "size": 26357312
   }
 }
