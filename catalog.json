@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-14T15:39:58Z",
+  "generated": "2026-12-14T16:09:30Z",
   "apps": [
     {
       "id": "autobrawl",
@@ -1217,9 +1217,9 @@
         "rocknix-aarch64": {
           "source": {
             "type": "pinned",
-            "version": "1.2.2",
-            "url": "https://voxel.racing/rocknix/voxel-gt-1.2.2-aarch64.tar.gz",
-            "sha256": "523cfa4323ed8b1d46057f74653022acb02542b906289fb6463e8cd231346b2c"
+            "version": "1.2.3",
+            "url": "https://voxel.racing/rocknix/voxel-gt-1.2.3-aarch64.tar.gz",
+            "sha256": "e1cfd661a1d72fdb1413d858f134a3f4487f022ea07dc409ca9059a86c0839be"
           },
           "size_mb": 0.01,
           "home": "voxel-gt",
