@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-18T06:20:04Z",
+  "generated": "2026-12-18T06:29:02Z",
   "apps": [
     {
       "id": "autobrawl",
@@ -1207,6 +1207,7 @@
       "blurb": "Voxel touring-car racing from voxel.racing, full screen in Quiote with the pad mapped; plays offline after the first launch. On the Flip 2 the stick rings show the driving line and revs.",
       "description": "The game is the web app at voxel.racing: online it loads the latest version, offline it plays the copy from the last launch. Portmart installs the ROCKNIX parts: the launcher and a small local server (python3) that drives the Retroid Pocket Flip 2's stick rings. The left ring shows the colour of the driving line where you are, the right one is a rev counter with the limiter flash; outside a race they go back to the battery display. Devices without the rings just play. Home exits.",
       "community": false,
+      "private": false,
       "kind": "app",
       "depends": [
         "quiote"
@@ -1270,7 +1271,14 @@
               "caption": "title screen, headless render",
               "prototype": false
             }
-          ]
+          ],
+          "video": {
+            "mp4": "web/loop.mp4",
+            "webm": "web/loop.webm",
+            "poster": "web/shot-1.webp",
+            "caption": "World tour",
+            "prototype": false
+          }
         }
       }
     },
