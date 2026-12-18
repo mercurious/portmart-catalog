@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-18T06:49:28Z",
+  "generated": "2026-12-18T06:54:08Z",
   "apps": [
     {
       "id": "autobrawl",
@@ -723,7 +723,7 @@
         }
       },
       "media": {
-        "icon": "icon.png",
+        "icon": "icon-route7.png",
         "icon_generated": false,
         "screens": [
           {
@@ -733,11 +733,11 @@
           }
         ],
         "files": [
-          "icon.iconM.dense.six",
-          "icon.iconM.large.six",
-          "icon.iconS.dense.six",
-          "icon.iconS.large.six",
-          "icon.png",
+          "icon-route7.iconM.dense.six",
+          "icon-route7.iconM.large.six",
+          "icon-route7.iconS.dense.six",
+          "icon-route7.iconS.large.six",
+          "icon-route7.png",
           "shot-1.hero.dense.six",
           "shot-1.hero.large.six",
           "shot-1.png",
