@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-18T08:28:35Z",
+  "generated": "2026-12-20T03:46:14Z",
   "apps": [
     {
       "id": "autobrawl",
@@ -22,7 +22,7 @@
           "source": {
             "type": "unpublished"
           },
-          "size_mb": 53.7,
+          "size_mb": 54.7,
           "home": "autobrawl",
           "launchers": [
             {
